@@ -22,7 +22,7 @@ jobs:
           # noinspection UndefinedParamsPresent
           fetch-depth: 0  # a full history is required for pull request analysis
       - name: 'Qodana Scan'
-        uses: JetBrains/qodana-action@v2026.1
+        uses: JetBrains/qodana-action@v2026.3
         with:
           # noinspection UndefinedParamsPresent
           pr-mode: false
