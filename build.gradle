@@ -106,7 +106,7 @@ repositories {
 dependencies {
     // Enforces a single, consistent version across all Netty modules brought in by JDA
     implementation platform('io.netty:netty-bom:4.2.21.Final')
-    implementation 'io.netty:netty-all:4.2.21.Final'
+    implementation 'io.netty:netty-all:4.2.22.Final'
     // Paper API and PacketEvents also pull Netty transitively into the compile classpath.
     compileOnly platform('io.netty:netty-bom:4.2.21.Final')
 
